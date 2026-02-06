@@ -1,0 +1,2 @@
+# Use path absoluto para garantir que o link seja gerado corretamente
+app_include_css = ["/assets/nexcore/css/nexcore_theme.css"]

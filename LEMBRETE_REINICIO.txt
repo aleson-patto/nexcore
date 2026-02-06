@@ -1,0 +1,35 @@
+========================================
+  NEXCORE - LEMBRETE APÓS REINICIAR
+========================================
+
+STATUS: Ubuntu JA FOI INSTALADO! ✅
+
+AGORA VOCE PRECISA:
+
+1. REINICIAR O COMPUTADOR (necessario para ativar o Ubuntu)
+
+APOS REINICIAR:
+
+2. Abrir Ubuntu (primeira vez)
+   - Procurar "Ubuntu" no menu Iniciar
+   - Ou executar: wsl
+
+3. Configurar Ubuntu
+   - Criar usuário (ex: nexcore)
+   - Criar senha (ANOTAR BEM!)
+
+4. Atualizar sistema
+   sudo apt update
+   sudo apt upgrade -y
+
+5. Seguir GUIA_COMPLETO_INSTALACAO.md
+   - ETAPA 2: Instalar PostgreSQL
+
+========================================
+
+ARQUIVOS IMPORTANTES:
+- APOS_REINICIAR.md (instruções detalhadas)
+- GUIA_COMPLETO_INSTALACAO.md (guia completo)
+- MEMORIA_ATIVA.bat (verificar status)
+
+========================================

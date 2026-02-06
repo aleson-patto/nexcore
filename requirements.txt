@@ -1,0 +1,11 @@
+# NEXCORE - Requirements
+# Baseado no Frappe Framework
+
+frappe-bench>=5.0.0
+frappe>=15.0.0
+
+# Dependências adicionais
+python-dateutil>=2.8.0
+requests>=2.31.0
+psycopg2-binary>=2.9.0
+mysqlclient>=2.1.0
